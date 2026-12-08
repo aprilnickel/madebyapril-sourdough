@@ -1,0 +1,58 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Made By April: Sourdough – Docs</title>
+    <link>http://localhost:1313/docs/</link>
+    <description>Recent content in Docs on Made By April: Sourdough</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 07 Dec 2026 21:18:26 -0700</lastBuildDate>
+    
+	  <atom:link href="http://localhost:1313/docs/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+      
+        
+      
+    
+    
+    <item>
+      <title>Resources</title>
+      <link>http://localhost:1313/resources/</link>
+      <pubDate>Mon, 07 Dec 2026 21:18:26 -0700</pubDate>
+      
+      <guid>http://localhost:1313/resources/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Equipment</title>
+      <link>http://localhost:1313/equipment/</link>
+      <pubDate>Mon, 07 Dec 2026 21:34:15 -0700</pubDate>
+      
+      <guid>http://localhost:1313/equipment/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Ingredients</title>
+      <link>http://localhost:1313/ingredients/</link>
+      <pubDate>Mon, 07 Dec 2026 21:34:38 -0700</pubDate>
+      
+      <guid>http://localhost:1313/ingredients/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+  </channel>
+</rss>

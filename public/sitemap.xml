@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:1313/resources/</loc>
+    <lastmod>2026-12-07T21:18:26-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/equipment/</loc>
+    <lastmod>2026-12-07T21:34:15-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ingredients/</loc>
+    <lastmod>2026-12-07T21:34:38-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/recipe/</loc>
+    <lastmod>2026-12-08T11:02:43-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/timetables/</loc>
+    <lastmod>2026-12-08T11:02:57-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/faqs/</loc>
+    <lastmod>2026-12-08T11:03:03-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/workshop-prep/</loc>
+    <lastmod>2026-12-08T11:03:10-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/advanced/</loc>
+    <lastmod>2026-12-08T11:03:18-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-07T21:18:20-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+  </url>
+</urlset>

@@ -2,11 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/ingredients/starter/</loc>
+    <lastmod>2026-12-10T14:12:47-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/resources/</loc>
     <lastmod>2026-12-07T21:18:26-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/ingredients/flour/</loc>
+    <lastmod>2026-12-10T14:22:42-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/equipment/</loc>
     <lastmod>2026-12-07T21:34:15-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/ingredients/add-ins/</loc>
+    <lastmod>2026-12-10T14:29:56-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/ingredients/</loc>
     <lastmod>2026-12-07T21:34:38-07:00</lastmod>

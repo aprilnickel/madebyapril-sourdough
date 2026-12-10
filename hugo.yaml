@@ -29,3 +29,12 @@ menu:
       url: "https://www.instagram.com/april.dawne.bakes/"
       params:
         icon: instagram
+
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        delimiters:
+          block: [['\[', '\]'], ["$$", "$$"]]
+          inline: [['\(', '\)']]
+        enable: true

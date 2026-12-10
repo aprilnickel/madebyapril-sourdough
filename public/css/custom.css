@@ -1,0 +1,57 @@
+:root {
+  /* Dusty grape: #6c6ea0 */
+  --primary-hue: 238deg;
+  --primary-saturation: 21%;
+  --primary-lightness: 53%;
+  /* Pale slate: #cbcbd4 */
+  --secondary-hue: 240deg;
+  --secondary-saturation: 9%;
+  --secondary-lightness: 81%;
+
+  --color-primary-50: var(--hx-color-primary-50);
+  --color-primary-100: var(--hx-color-primary-100);
+  --color-primary-200: var(--hx-color-primary-200);
+  --color-primary-300: var(--hx-color-primary-300);
+  --color-primary-400: var(--hx-color-primary-400);
+  --color-primary-500: var(--hx-color-primary-500);
+  --color-primary-600: var(--hx-color-primary-600);
+  --color-primary-700: var(--hx-color-primary-700);
+  --color-primary-800: var(--hx-color-primary-800);
+  --color-primary-900: var(--hx-color-primary-900);
+
+  --color-secondary-50: hsl(var(--secondary-hue) var(--secondary-saturation) calc(var(--secondary-lightness) + calc(calc(100% - var(--secondary-lightness)) / 50) * 47));
+  --color-secondary-100: hsl(var(--secondary-hue) var(--secondary-saturation) calc(var(--secondary-lightness) + calc(calc(100% - var(--secondary-lightness)) / 50) * 44));
+  --color-secondary-200: hsl(var(--secondary-hue) var(--secondary-saturation) calc(var(--secondary-lightness) + calc(calc(100% - var(--secondary-lightness)) / 50) * 36));
+  --color-secondary-300: hsl(var(--secondary-hue) var(--secondary-saturation) calc(var(--secondary-lightness) + calc(calc(100% - var(--secondary-lightness)) / 50) * 27));
+  --color-secondary-400: hsl(var(--secondary-hue) var(--secondary-saturation) calc(var(--secondary-lightness) + calc(calc(100% - var(--secondary-lightness)) / 50) * 16));
+  --color-secondary-500: hsl(var(--secondary-hue) var(--secondary-saturation) var(--secondary-lightness));
+  --color-secondary-600: hsl(var(--secondary-hue) var(--secondary-saturation) calc(calc(var(--secondary-lightness) / 50) * 45));
+  --color-secondary-700: hsl(var(--secondary-hue) var(--secondary-saturation) calc(calc(var(--secondary-lightness) / 50) * 39));
+  --color-secondary-800: hsl(var(--secondary-hue) var(--secondary-saturation) calc(calc(var(--secondary-lightness) / 50) * 32));
+  --color-secondary-900: hsl(var(--secondary-hue) var(--secondary-saturation) calc(calc(var(--secondary-lightness) / 50) * 24));
+}
+
+@layer theme {
+  :root {
+    --hx-default-mono-font-family: "JetBrains Mono", monospace;
+  }
+}
+
+.hextra-nav-container nav > a:first-child {
+  color: var(--color-primary-600);
+
+  svg {
+    color: var(--color-primary-800);
+    margin-right: 0.5rem;
+  }
+}
+
+html[class~="dark"] {
+  .hextra-nav-container nav > a:first-child {
+    color: var(--color-primary-300);
+
+    svg {
+      color: var(--color-primary-500);
+    }
+  }
+}

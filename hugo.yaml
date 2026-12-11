@@ -17,6 +17,8 @@ params:
   footer:
     displayCopyright: false
     displayPoweredBy: false
+  page:
+    displayPagination: false
 
 menu:
   main:

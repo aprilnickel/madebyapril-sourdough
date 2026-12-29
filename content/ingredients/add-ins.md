@@ -1,6 +1,5 @@
 ---
 date: "2026-12-10T14:29:56-07:00"
-draft: true
 title: "Add-ins (Fun stuff!)"
 weight: 3
 ---

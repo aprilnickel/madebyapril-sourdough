@@ -1,6 +1,5 @@
 ---
 date: "2026-12-10T14:12:47-07:00"
-draft: true
 title: "Starter"
 weight: 1
 ---

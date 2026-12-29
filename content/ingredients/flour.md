@@ -1,6 +1,5 @@
 ---
 date: "2026-12-10T14:22:42-07:00"
-draft: true
 title: "Flour"
 weight: 2
 ---

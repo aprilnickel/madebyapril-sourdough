@@ -1,7 +1,7 @@
 ---
 date: "2026-12-10T14:22:42-07:00"
 title: "Flour"
-weight: 2
+weight: 5
 ---
 
 Elaine has some really great information about flour on her website: https://foodbodsourdough.com/flour/

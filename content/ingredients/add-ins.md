@@ -1,7 +1,7 @@
 ---
 date: "2026-12-10T14:29:56-07:00"
 title: "Add-ins (Fun stuff!)"
-weight: 3
+weight: 6
 ---
 
 ## Example add-ins

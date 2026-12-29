@@ -1,7 +1,7 @@
 ---
 date: "2026-12-08T11:03:10-07:00"
 title: "Workshop Prep"
-weight: 7
+weight: 10
 ---
 
 ## To Bring:

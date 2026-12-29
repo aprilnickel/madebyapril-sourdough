@@ -46,12 +46,36 @@
   }
 }
 
+.hextra-footer {
+  background-color: var(--color-primary-500);
+
+  .hextra-custom-footer {
+    color: var(--hx-color-gray-200);
+
+    .wheat-attr {
+      color: var(--hx-color-gray-400);
+    }
+  }
+}
+
 html[class~="dark"] {
   .hextra-nav-container nav > a:first-child {
     color: var(--color-primary-300);
 
     svg {
       color: var(--color-primary-500);
+    }
+  }
+
+  .hextra-footer {
+    background-color: var(--color-primary-900);
+
+    .hextra-custom-footer {
+      color: var(--hx-color-gray-300);
+
+      .wheat-attr {
+        color: var(--hx-color-gray-500);
+      }
     }
   }
 }
